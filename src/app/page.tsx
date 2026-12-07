@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { Hero } from "@/components/Hero";
+import { HeroSlideshow } from "@/components/HeroSlideshow";
 import { Reveal } from "@/components/Reveal";
 import { ParallaxShape } from "@/components/ParallaxShape";
 
@@ -42,11 +42,9 @@ export default function HomePage() {
           all overlaid on one full-bleed photo, starting directly below the nav.
           PLACEHOLDER PHOTO (Unsplash, free license) — must be swapped for a real
           New Era Academy campus photo before launch. */}
-      <Hero
+      <HeroSlideshow
         title="Early Child Education for Continuous Success"
         intro="New Era Academy is dedicated to nurturing young minds and fostering lifelong learning. At our academy, we believe that every child has the potential to shine, and we strive to create a secure, stimulating environment that encourages exploration and growth."
-        imageSrc="/images/hero-home-banner-children-playing.jpeg"
-        imageAlt="Placeholder photo — young children playing with toys on the floor of a bright early-learning room while caregivers sit with them. Replace with a real New Era Academy campus photo before launch."
       />
 
       {/* Mission statement */}
